@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Health Compass ZA - Compare Health Insurance</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">
+                <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="35" fill="#667eea"/>
+                    <path d="M50 25 L50 45 M50 55 L50 75 M35 50 L45 50 M55 50 L65 50" stroke="white" stroke-width="6" stroke-linecap="round"/>
+                    <circle cx="50" cy="50" r="8" fill="white"/>
+                </svg>
+            </div>
+            <h1>Health Compass ZA</h1>
+            <p class="tagline">Navigate Your Health Insurance Options with Confidence</p>
+        </div>
+
+        <div class="search-section" id="searchSection">
+            <div class="search-box">
+                <input type="text" class="search-input" id="searchInput" placeholder="Search for health insurance providers...">
+                <span class="search-icon">🔍</span>
+            </div>
+
+            <div class="insurance-grid" id="insuranceGrid">
+                <!-- Insurance cards will be populated here by JavaScript -->
+            </div>
+        </div>
+
+        <div class="details-section" id="detailsSection">
+            <button class="back-button" onclick="showSearch()">← Back to Search</button>
+            
+            <div class="company-header" id="companyHeader"></div>
+
+            <div class="info-tabs">
+                <button class="tab active" onclick="switchTab('overview')">Overview</button>
+                <button class="tab" onclick="switchTab('plans')">Plans & Pricing</button>
+                <button class="tab" onclick="switchTab('comparison')">Pros & Cons</button>
+                <button class="tab" onclick="switchTab('reviews')">User Reviews</button>
+                <button class="tab" onclick="switchTab('analysis')">Haskell Analysis</button>
+            </div>
+
+            <div id="tabContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
